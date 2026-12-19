@@ -29,7 +29,7 @@ export const profile = {
 
 export const links = {
   github: 'https://github.com/Rishuraj2003-cmd',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/rishu-raj-86309b223/',
   resume: '/resume.pdf',
 }
 
@@ -113,7 +113,7 @@ export const terminalData = {
       { text: `Phone: ${profile.phone}`, href: `tel:${profile.phone.replace(/\s/g, '')}` },
       { text: `Location: ${profile.contactLocation}`, href: '' },
       { text: `GitHub: ${links.github}`, href: links.github },
-      { text: 'LinkedIn: link not configured yet', href: '' },
+      { text: `LinkedIn: ${links.linkedin}`, href: links.linkedin },
     ],
     resume: [
       { text: 'Resume PDF is available in /public/resume.pdf', href: links.resume },
