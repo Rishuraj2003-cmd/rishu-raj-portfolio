@@ -215,7 +215,7 @@ export const projects = [
       'Frontend interface for accessing funding information.',
     ],
     technologies: ['React.js', 'Tailwind CSS', 'Blockchain'],
-    githubUrl: '',
+    githubUrl: 'https://github.com/Rishuraj2003-cmd/govLedger',
     liveUrl: 'https://govledger.netlify.app/auth',
   },
   {
@@ -234,7 +234,7 @@ export const projects = [
       'Report management (Create, Edit and Delete).',
     ],
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
-    githubUrl: '',
+    githubUrl: 'https://github.com/Rishuraj2003-cmd/lostfound_starter',
     liveUrl: 'https://findit-ivory.vercel.app/',
   },
 ]
