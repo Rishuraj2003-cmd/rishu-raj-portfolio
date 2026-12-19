@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3305 >>
+stream
+BT /F2 24 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 800 Tm (RISHU RAJ) Tj ET
+BT /F1 12 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 780 Tm (MERN Stack Developer | Entry Level) Tj ET
+BT /F1 9 Tf 0.090 0.100 0.130 rg 1 0 0 1 392 800 Tm (rr907194@gmail.com) Tj ET
+BT /F1 9 Tf 0.090 0.100 0.130 rg 1 0 0 1 392 786 Tm (+91 7546857119) Tj ET
+BT /F1 9 Tf 0.090 0.100 0.130 rg 1 0 0 1 392 772 Tm (Dighwara, Bihar, India) Tj ET
+BT /F1 9 Tf 0.149 0.388 0.921 rg 1 0 0 1 392 758 Tm (github.com/Rishuraj2003-cmd) Tj ET
+0.149 0.388 0.921 RG 1.2 w 56 746 m 556 746 l S
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 720 Tm (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 702 Tm (Entry-level MERN Stack Developer passionate about building modern, scalable and) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 688 Tm (user-friendly web applications. Hands-on experience with full-stack development,) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 674 Tm (authentication, CRUD operations, database management and responsive interfaces.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 660 Tm (Currently looking for an opportunity to start a professional journey in software development.) Tj ET
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 636 Tm (WORK EXPERIENCE) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 618 Tm (MERN Stack Developer Intern - Shree Royale Devine) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 56 604 Tm (Hybrid - Patna | December 2025 - January 2026) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 586 Tm (- Developed a scalable real estate web application and CRM system using the MERN stack.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 572 Tm (- Implemented secure authentication and CRUD operations.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 558 Tm (- Developed search functionality.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 544 Tm (- Automated communication workflows using WhatsApp API and email services.) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 64 530 Tm (Technologies: MongoDB, Node.js, Express.js, React.js, Tailwind CSS.) Tj ET
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 498 Tm (FEATURED PROJECTS) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 480 Tm (GovLedger | Government Fund Tracker | Group Project) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 466 Tm (Blockchain-based government fund tracking platform for transparency and integrity) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 453 Tm (in fund management, with public funding visibility and a frontend interface.) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 64 440 Tm (Stack: React.js, Tailwind CSS, Blockchain) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 414 Tm (Findit | Lost & Found Platform | Individual Project) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 400 Tm (- Full-stack application to report and discover lost and found items.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 387 Tm (- Authentication, sign-in/sign-out, search, filtering, comments and chatting.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 374 Tm (- Report management: create, edit and delete.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 64 361 Tm (- Stack: MongoDB, Express.js, React.js, Node.js, Tailwind CSS.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 3023 >>
+stream
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 780 Tm (EDUCATION) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 760 Tm (B.Tech - Computer Science and Engineering \(IoT\)) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 746 Tm (Government Engineering College, Gopalganj, Bihar) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 56 733 Tm (2022 - 2026 | CGPA: 8.17) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 709 Tm (Class XII - Science \(CBSE\)) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 695 Tm (Satyam International, Patna, Bihar) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 56 682 Tm (2019 - 2020) Tj ET
+BT /F2 10.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 658 Tm (Class X - CBSE) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 644 Tm (Shakti Shanti Academy, Ami, Saran, Bihar) Tj ET
+BT /F1 9 Tf 0.350 0.390 0.450 rg 1 0 0 1 56 631 Tm (2017 - 2018) Tj ET
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 603 Tm (TECHNICAL SKILLS) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 583 Tm (Languages:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 583 Tm (C, Java, C++, SQL) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 567 Tm (Frontend:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 567 Tm (HTML5, CSS3, JavaScript, React.js, Tailwind CSS) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 551 Tm (Backend:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 551 Tm (Node.js, Express.js, REST APIs) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 535 Tm (Databases:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 535 Tm (MongoDB, SQL) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 519 Tm (Tools:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 519 Tm (Git, GitHub, VS Code, Eclipse, Postman) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 503 Tm (Testing:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 503 Tm (Functional Testing, Regression Testing, UAT, Test Case Design, Defect Life Cycle, SDLC & STLC, Agile, Jira, API Testing) Tj ET
+BT /F2 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 487 Tm (Core Concepts:) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 150 487 Tm (Core Java, OOPs, DBMS, Operating Systems, Computer Networks, IoT, Cyber Security) Tj ET
+BT /F2 11 Tf 0.149 0.388 0.921 rg 1 0 0 1 56 459 Tm (ACHIEVEMENTS) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 439 Tm (- Founded and led the college coding club.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 424 Tm (- Organized 5+ coding events and hackathons.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 409 Tm (- Runner-up at Inter-College Hackathon "Eco Tech Recycle", L.N.J.P.I.T., Chapra.) Tj ET
+BT /F1 9.5 Tf 0.090 0.100 0.130 rg 1 0 0 1 56 394 Tm (- Selected through college placement at QSpiders Noida; received Manual Testing training.) Tj ET
+0.850 0.870 0.900 RG 0.7 w 56 52 m 556 52 l S
+BT /F1 8 Tf 0.350 0.390 0.450 rg 1 0 0 1 56 36 Tm (Rishu Raj - MERN Stack Developer) Tj ET
+BT /F1 8 Tf 0.350 0.390 0.450 rg 1 0 0 1 430 36 Tm (Page 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+9 0 obj
+<< /Title (Rishu Raj - Resume) /Author (Rishu Raj) /Creator (Portfolio) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000000353 00000 n 
+0000000489 00000 n 
+0000003845 00000 n 
+0000006919 00000 n 
+0000006968 00000 n 
+trailer
+<< /Size 10 /Root 8 0 R /Info 9 0 R >>
+startxref
+7058
+%%EOF
