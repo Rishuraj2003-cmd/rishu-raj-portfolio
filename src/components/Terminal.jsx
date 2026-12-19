@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useReducedMotion } from 'framer-motion'
 import { terminalData } from '../data/portfolio'
+import { recordResumeDownload } from '../lib/counters'
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 const supported = Object.keys(terminalData.responses)
@@ -188,7 +189,10 @@ export default function Terminal() {
                   rel="noreferrer"
                   download={line.href.endsWith('.pdf') ? '' : undefined}
                   className="text-neon underline decoration-neon/30 underline-offset-4 hover:decoration-neon"
-                  onClick={(event) => event.stopPropagation()}
+                  onClick={(event) => {
+                    event.stopPropagation()
+                    if (line.href.endsWith('.pdf')) recordResumeDownload()
+                  }}
                 >
                   {line.text}
                 </a>

@@ -33,6 +33,12 @@ export const links = {
   resume: '/resume.pdf',
 }
 
+export const counters = {
+  baseUrl: 'https://countapi.mileshilliard.com/api/v1',
+  visitsKey: 'rishuraj2003-cmd-portfolio-visits',
+  downloadsKey: 'rishuraj2003-cmd-portfolio-resume-downloads',
+}
+
 export const navItems = [
   { label: '~/home', id: 'home' },
   { label: 'About', id: 'about' },

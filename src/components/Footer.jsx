@@ -1,5 +1,6 @@
 import { ArrowUpRight, TerminalSquare } from 'lucide-react'
 import { links, navItems, profile, socials } from '../data/portfolio'
+import { recordResumeDownload } from '../lib/counters'
 import SocialIcon from './SocialIcon'
 
 export default function Footer() {
@@ -51,7 +52,7 @@ export default function Footer() {
                   </li>
                 ))}
                 <li>
-                  <a href={links.resume} download className="text-sm text-slate-300 transition-colors hover:text-neon">
+                  <a href={links.resume} download onClick={recordResumeDownload} className="text-sm text-slate-300 transition-colors hover:text-neon">
                     Resume
                   </a>
                 </li>

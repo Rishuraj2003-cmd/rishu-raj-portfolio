@@ -2,8 +2,10 @@ import { useEffect, useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, ArrowRight, Download, Github, Mail } from 'lucide-react'
 import { links, profile, socials } from '../data/portfolio'
+import { recordResumeDownload } from '../lib/counters'
 import Terminal from './Terminal'
 import SocialIcon from './SocialIcon'
+import LiveStats from './LiveStats'
 
 function TypedRoles({ roles }) {
   const reduceMotion = useReducedMotion()
@@ -85,18 +87,21 @@ export default function Hero() {
             <a href="#projects" className="btn-primary">
               Explore My Work <ArrowRight size={17} />
             </a>
-            <a href={links.resume} download className="btn-secondary">
+            <a href={links.resume} download onClick={recordResumeDownload} className="btn-secondary">
               <Download size={17} /> Download Resume
             </a>
           </div>
 
-          <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
-            {profile.stats.map((stat) => (
-              <div key={stat.label} className="flex items-baseline gap-2">
-                <span className="font-mono text-lg font-semibold text-white">{stat.value}</span>
-                <span className="text-xs text-slate-500">{stat.label}</span>
-              </div>
-            ))}
+          <div className="mt-9 border-t border-line pt-6">
+            <LiveStats />
+            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+              {profile.stats.map((stat) => (
+                <div key={stat.label} className="flex items-baseline gap-2">
+                  <span className="font-mono text-lg font-semibold text-white">{stat.value}</span>
+                  <span className="text-xs text-slate-500">{stat.label}</span>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="mt-7 flex items-center gap-3">
