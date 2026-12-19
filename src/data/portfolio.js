@@ -216,7 +216,7 @@ export const projects = [
     ],
     technologies: ['React.js', 'Tailwind CSS', 'Blockchain'],
     githubUrl: '',
-    liveUrl: '',
+    liveUrl: 'https://govledger.netlify.app/auth',
   },
   {
     id: 'findit',
@@ -235,7 +235,7 @@ export const projects = [
     ],
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
     githubUrl: '',
-    liveUrl: '',
+    liveUrl: 'https://findit-ivory.vercel.app/',
   },
 ]
 
